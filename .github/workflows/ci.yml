@@ -109,7 +109,7 @@ jobs:
       # mobile network a fixed ~400-500ms of FCP/LCP regardless of image weight or loading
       # strategy — investigated in docs/PROGRESS.md (2026-09-28) before lowering the bar.
       - name: Lighthouse CI — performance ≥ 90, accessibility/best-practices/SEO ≥ 95
-        uses: treosh/lighthouse-ci-action@3e7e23fb74242897f95c0ba9cabad3d0227b9b18 # 12.6.2
+        uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # 13.8.0
         with:
           configPath: ./lighthouserc.json
           uploadArtifacts: true
